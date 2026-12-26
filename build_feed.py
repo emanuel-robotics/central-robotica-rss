@@ -3,6 +3,7 @@ import email.utils
 import html
 import json
 import re
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -40,7 +41,22 @@ def to_rfc2822(date_str: str) -> str:
 
 def main():
     now_ts = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
-    indice_js = fetch_text(f"{BASE_URL}indice.js?t={now_ts}")
+
+    indice_js = None
+    for idx_url in (
+        f"{BASE_URL}dados/indice.js?t={now_ts}",
+        f"{BASE_URL}indice.js?t={now_ts}",
+    ):
+        try:
+            indice_js = fetch_text(idx_url)
+            if "CR_INDICE" in indice_js:
+                break
+        except Exception:
+            continue
+
+    if not indice_js:
+        raise RuntimeError("Não foi possível baixar indice.js.")
+
     indice = extract_json_object(indice_js)
 
     meses = sorted(indice.get("meses", {}).keys())
@@ -48,13 +64,13 @@ def main():
         raise RuntimeError("Nenhum mês encontrado em CR_INDICE.")
 
     mes_atual = meses[-1]  # ex: "2026-12"
-    arquivo_mes = mes_atual.replace("-", "_") + ".js"  # ex: "2026_12.js"
     versao = urllib.parse.quote(str(indice.get("atualizado", now_ts)))
 
     dados_js = None
     for candidate in (
-        f"{BASE_URL}dados/{arquivo_mes}?v={versao}",
-        f"{BASE_URL}{arquivo_mes}?v={versao}",
+        f"{BASE_URL}dados/meses/{mes_atual}.js?v={versao}",
+        f"{BASE_URL}dados/{mes_atual.replace('-', '_')}.js?v={versao}",
+        f"{BASE_URL}{mes_atual.replace('-', '_')}.js?v={versao}",
     ):
         try:
             dados_js = fetch_text(candidate)
@@ -64,7 +80,7 @@ def main():
             continue
 
     if not dados_js:
-        raise RuntimeError(f"Não foi possível baixar {arquivo_mes}.")
+        raise RuntimeError(f"Não foi possível baixar os dados de {mes_atual}.")
 
     dados_mes = extract_json_object(dados_js)
 
@@ -123,5 +139,4 @@ def main():
 
 
 if __name__ == "__main__":
-    import urllib.parse
     main()
