@@ -24,6 +24,24 @@
       <description>&lt;p&gt;&lt;img src="https://image.zdnet.co.kr/2026/08/12/a617b7a39f795e1a153d6dfc1988056c.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Robotis está divulgando os desenhos de design e o código-fonte de seu humanóide autodesenvolvido para o exterior. A Robotis anunciou no dia 30 que seguirá essa estratégia de negócios aberta ao participar da ‘CES 2027’, que será realizada em Las Vegas, nos EUA, de 6 a 9 do próximo mês. Esta é a primeira vez que a Robotis tem um estande independente na CES. Em particular, a Robotis planeia divulgar desenhos de design e código-fonte para que empresas externas e institutos de investigação possam utilizar a tecnologia e o conhecimento acumulado através do seu próprio desenvolvimento humanóide. Além disso, a empresa planeja proteger mais de 10 tipos de modelos humanóides externos usando Dynamixel no próximo ano. ‘AIS-K1’, uma plataforma humanóide para pesquisa e desenvolvimento, também será vendida a partir de fevereiro do próximo ano. Kim Byeong-soo, CEO da Robotis, disse: &amp;quot;Nossa experiência na fabricação de humanóides é nossa vantagem competitiva no desenvolvimento de atuadores para humanóides. Como especialistas em atuadores que entendem os princípios e mercados de robôs, forneceremos uma base para empresas e desenvolvedores globais implementarem seus próprios humanóides&amp;quot;.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>OpenPlaceRules lança registro aberto para regras locais de voo de drones</title>
+      <link>https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules/</link>
+      <guid isPermaLink="false">db41344c2c99b5</guid>
+      <pubDate>Wed, 30 Dec 2026 10:10:00 -0300</pubDate>
+      <author>sUAS News</author>
+      <enclosure url="https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/openplacerules.webp?fit=600%2C339&amp;ssl=1" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/openplacerules.webp?fit=600%2C339&amp;amp;ssl=1" alt=""&gt;&lt;/p&gt;&lt;p&gt;Os pilotos de drones estão acostumados a verificar o espaço aéreo antes de um voo. Mas muitas das regras que decidem se você pode voar de um determinado lugar não estão em um aplicativo de espaço aéreo. Eles estão no site de um parque, na lista de itens proibidos de um estádio ou enterrados em um PDF sobre políticas universitárias. Iniciamos o OpenPlaceRules para reunir essas regras publicadas em um local aberto e gratuito. Cada entrada cobre um local específico, diz qual é a regra publicada e tem um link para a fonte para que você mesmo possa lê-la.&lt;br&gt;O mesmo registro abrange câmeras, óculos inteligentes e robôs, porque as pessoas que administram esses locais muitas vezes escrevem regras para todos eles ao mesmo tempo. OpenPlaceRules não substitui ferramentas oficiais do espaço aéreo, NOTAMs ou autorizações de voo.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AGIBOT revela NORA, um robô humanóide construído para dançar e entreter multidões</title>
+      <link>https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot</link>
+      <guid isPermaLink="false">bab730a9da87b3</guid>
+      <pubDate>Wed, 30 Dec 2026 11:09:00 -0300</pubDate>
+      <author>Interesting Engineering</author>
+      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/12/NORA.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://cms.interestingengineering.com/wp-content/uploads/2026/12/NORA.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;A AGIBOT apresentou o NORA, um humanóide projetado para entreter o público e representar marcas, com lançamento comercial previsto para 2027.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AhnLab lança solução de segurança específica para robôs... Visando o mercado físico de IA</title>
       <link>https://it.chosun.com/news/articleView.html?idxno=3000000004476</link>
       <guid isPermaLink="false">66e151078fb212</guid>
@@ -31,6 +49,15 @@
       <author>IT조선</author>
       <enclosure url="https://cdn.it.chosun.com/news/photo/202612/3000000004476_505105_1245.jpg" type="image/jpeg" />
       <description>&lt;p&gt;&lt;img src="https://cdn.it.chosun.com/news/photo/202612/3000000004476_505105_1245.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;AhnLab lançou uma solução de segurança específica para robôs que fornece proteção integrada para o corpo do robô e a infraestrutura operacional. Este produto foi projetado para evitar que ataques cibernéticos causem mau funcionamento do robô, paralisações de trabalho ou acidentes físicos. AhnLab (CEO Seok-gyun Kang) anunciou no dia 30 que lançou ‘AhnLab EPS for ROS’, uma solução de segurança que suporta a operação segura de robôs em resposta à era da inteligência artificial física (IA física). AhnLab EPS para ROS é uma solução de segurança de endpoint especializada para o ambiente ROS, uma plataforma de software de código aberto (SW) para robôs. Os administradores podem verificar o status de segurança do corpo do robô, sistema de controle que atribui tarefas, sistema de controle industrial, estação de trabalho, etc. a partir do console integrado de gerenciamento de segurança e aplicar políticas de segurança para cada equipamento.&lt;br&gt;AhnLab também está pesquisando tecnologia para evitar a interrupção das funções de controle do robô devido a ataques cibernéticos e induzir a parada segura dos robôs em situações de falha inesperada. Taesoo Han, chefe do departamento de desenvolvimento de convergência da AhnLab, disse: “Com base em nossa tecnologia de segurança de TI/TO acumulada e em pesquisa e desenvolvimento específicos de robôs, desenvolveremos tecnologias que podem aumentar a segurança de locais industriais, colaborando com várias empresas de fabricação e operação de robôs”.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Damien invade a segurança dos robôs. Clientes de semicondutores e defesa apresentaram requisitos de certificação | Mercado concentrado | Títulos</title>
+      <link>https://money.udn.com/money/story/5710/9971654</link>
+      <guid isPermaLink="false">d6bdcbc5d61e14</guid>
+      <pubDate>Wed, 30 Dec 2026 12:57:00 -0300</pubDate>
+      <author>經濟日報</author>
+      <enclosure url="https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/30/35660035.jpg&amp;M=1&amp;s=Y&amp;x=0&amp;y=143&amp;sw=1280&amp;sh=853&amp;sl=W&amp;fw=1050&amp;exp=3600" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/30/35660035.jpg&amp;amp;M=1&amp;amp;s=Y&amp;amp;x=0&amp;amp;y=143&amp;amp;sw=1280&amp;amp;sh=853&amp;amp;sl=W&amp;amp;fw=1050&amp;amp;exp=3600" alt=""&gt;&lt;/p&gt;&lt;p&gt;Os robôs de IA não competem apenas pela inteligência, mas também pela segurança da informação. Daming (4585) implantou linhas de defesa de segurança da informação em três níveis principais. Recentemente, clientes das áreas de semicondutores e defesa solicitaram certificação de segurança da informação. Com as vantagens de múltiplas certificações internacionais de segurança da informação, espera-se que Daming aproveite novas oportunidades de negócios para segurança da informação de robôs de IA. Damien obteve a certificação do sistema de gerenciamento de segurança da informação ISO/IEC 27001 e a certificação do processo de desenvolvimento de produtos de segurança IEC 62443-4-1 ML2 em 2025; em 2026, sua série TM AI Cobot S, que atendeu ao escopo da certificação, foi avaliada independentemente pela DEKRA e obteve a certificação de segurança de produto IEC 62443-4-2 SL2, tornando-se o primeiro fabricante de robôs colaborativos de IA visual integrado do mundo a obter esta certificação.&lt;/p&gt;</description>
     </item>
     <item>
       <title>AgiBot revela o robô humanóide NORA que pode tocar piano e realizar mais de 30 expressões faciais</title>
@@ -49,6 +76,14 @@
       <author>Pandaily</author>
       <enclosure url="https://cms-image.pandaily.com/1/pick4_alphabrain_2_embodied_memory_bf6b9aac5a.jpg" type="image/jpeg" />
       <description>&lt;p&gt;&lt;img src="https://cms-image.pandaily.com/1/pick4_alphabrain_2_embodied_memory_bf6b9aac5a.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;A AI² Robotics divulgou o relatório técnico do AlphaBrain 2.0, um modelo incorporado com memória de tarefas em escala horária, e anunciou que abriria o código-fonte do modelo. A 29 divulgou o relatório técnico do AlphaBrain 2.0, seu novo modelo de base incorporada inspirado no cérebro, e anunciou que abriria o código-fonte do modelo, informou a Sina Tech. De acordo com a AI² Robotics, o AlphaBrain 2.0 estabeleceu novos recordes entre modelos comparáveis ​​nos benchmarks RoboDojo e RoboTwin 2.0. No RoboDojo, em 42 tarefas e 6.300 testes de simulação, o AlphaBrain 2.0 obteve pontuação de 50,87, com uma taxa média de sucesso de 46,83% em cinco dimensões.&lt;br&gt;A AI² Robotics também afirma que o AlphaBrain 2.0 reduziu a taxa de erro geral em 40% em comparação com a geração anterior. 23 que se descreve como uma versão oficial de inferência e avaliação para AlphaBrain 2.0 no benchmark RoboCasa365, sob a licença MIT.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Com seu novo robô, Temano quer se firmar no trabalho subaquático</title>
+      <link>https://www.lesechos.fr/pme-regions/bretagne/avec-son-nouveau-robot-temano-veut-sancrer-dans-les-travaux-sous-marins-2269811</link>
+      <guid isPermaLink="false">990b8851951d92</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0300</pubDate>
+      <author>Les Echos</author>
+      <description />
     </item>
     <item>
       <title>Xiaomi lança modelo básico de robô universal Xiaomi-Robotics-2: 20 horas de operação autônoma contínua, 3.294 caixas dobráveis</title>
@@ -112,6 +147,33 @@
       <description>&lt;p&gt;&lt;img src="https://cdn.irobotnews.com/news/photo/202612/50358_106955_472.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Será oferecida uma oportunidade de compartilhar as últimas tendências tecnológicas nos campos de IA humanóide e física e experimentar diretamente o processo de aprendizagem de inteligência artificial usando robôs reais. ROS Doméstico (Robô&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Gigs, IA e a infernal busca por emprego na São Francisco de hoje</title>
+      <link>https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco</link>
+      <guid isPermaLink="false">782e88b45adc2b</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <author>The Guardian</author>
+      <enclosure url="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2f6c02d2c546fc96117b01fda16cadf4" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=2f6c02d2c546fc96117b01fda16cadf4" alt=""&gt;&lt;/p&gt;&lt;p&gt;Recentemente, respondendo a um anúncio no Craigslist, consegui um emprego treinando um robô humanóide para realizar tarefas físicas que antes só humanos podiam realizar. Por meio do mesmo quadro de empregos, me inscrevi para que um robô fizesse minha maquiagem por US$ 50, mas fui cancelado quando uma atualização de software causou uma falha. É assim que será a procura de emprego em São Francisco em 2026. Quando deixei a cidade e o meu trabalho de reportagem a tempo inteiro para um programa de mestrado em Paris em 2024, não me apercebi que tinha escolhido um dos períodos mais importantes da história para sair do mercado de trabalho dos EUA e de São Francisco.&lt;br&gt;Este boom criou uma explosão no treinamento de robôs como trabalho de meio período. Respondendo a um anúncio do Craigslist, fui até um prédio comercial sem mobília em São Francisco para “testes de teleoperação” que pagavam US$ 50 pela primeira hora de operação do robô e outros US$ 50 se eu passasse para o próximo nível.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zeroth produz e entrega seu 5.000º robô humanóide M1</title>
+      <link>https://humanoid.guide/zeroth-produces-and-delivers-its-5000th-m1-humanoid-robot/</link>
+      <guid isPermaLink="false">b9e5de3f243faa</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <author>Humanoid.guide</author>
+      <enclosure url="https://humanoid.guide/wp-content/uploads/2026/12/zeroth-produces-and-delivers-its-5-000th-m1-humanoid-robot.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://humanoid.guide/wp-content/uploads/2026/12/zeroth-produces-and-delivers-its-5-000th-m1-humanoid-robot.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Zeroth produziu e entregou seu 5.000º humanóide M1 em Suzhou, China, de acordo com o Global Times. A empresa afirma que o M1 é o primeiro modelo humanóide de consumo em todo o mundo a atingir esse volume de produção. As entregas em lote do robô compacto começaram em outubro, e a Zeroth afirma que suas instalações em Suzhou têm capacidade para fabricar mais de 100 unidades por dia. O Global Times relata que as unidades M1 foram introduzidas em jardins de infância, instituições de cuidados a idosos e residências.&lt;br&gt;Três dias antes da entrega do M1, a UBTECH Robotics retirou da linha seu 5.000º humanóide industrial em Liuzhou, informou o Global Times. As duas contagens medem coisas diferentes: a da Zeroth cobre um modelo e inclui a entrega da 5.000ª unidade, enquanto a da UBTECH é uma contagem da produção em uma linha industrial que inclui modelos projetados para fabricação automotiva, logística e fabricação de semicondutores.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>As 7 principais histórias de robótica de leitura obrigatória de 2026 – Engenharia interessante</title>
+      <link>https://interestingengineering.com/ai-robotics/top-seven-robotics-stories-2026</link>
+      <guid isPermaLink="false">ad8ff24c4434a3</guid>
+      <pubDate>Wed, 30 Dec 2026 12:29:00 -0300</pubDate>
+      <author>Interesting Engineering</author>
+      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/12/echo-humanoid-robot-lineup-realbotix.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://cms.interestingengineering.com/wp-content/uploads/2026/12/echo-humanoid-robot-lineup-realbotix.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Os robôs humanóides tornaram-se mais realistas, enfrentaram desafios desportivos e entraram em testes militares à medida que a robótica fazia grandes avanços em 2026.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Os robôs também precisam de segurança da informação! Daming apresenta antecipadamente uma IA física confiável</title>
       <link>https://money.udn.com/money/story/5612/9970469?from=edn_related_storybottom</link>
       <guid isPermaLink="false">545454700e3d4b</guid>
@@ -128,6 +190,15 @@
       <author>自由時報</author>
       <enclosure url="https://img.ltn.com.tw/Upload/business/page/400S/2026/12/30/5688086_1.jpg" type="image/jpeg" />
       <description>&lt;p&gt;&lt;img src="https://img.ltn.com.tw/Upload/business/page/400S/2026/12/30/5688086_1.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;A inteligência artificial (IA) está a acelerar no domínio físico e o limiar de aquisição de equipamento de produção inteligente global também aumentou. A gigante dos robôs Tat Ming (4585) disse hoje que os clientes nas áreas de semicondutores e defesa apresentaram recentemente requisitos de certificação de segurança da informação. Além disso, as principais disposições da &amp;quot;Lei de Resiliência Cibernética&amp;quot; (CRA) da UE serão aplicáveis ​​​​no final do próximo ano. Tat Ming fez planos antecipados nos três níveis de operações corporativas, pesquisa e desenvolvimento de produtos e proteção de equipamentos para fortalecer a competitividade do mercado global.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZenaTech (NASDAQ: ZENA) desenvolve protótipo de robô terrestre autônomo visando aplicações comerciais e de defesa dos EUA</title>
+      <link>https://markets.businessinsider.com/news-release/2026/12/30/3428548/0/en/zenatech-nasdaq-zena-develops-autonomous-ground-robot-prototype-targeting-u-s-defense-and-commercial-applications-qdyyfk</link>
+      <guid isPermaLink="false">ba223e4d069f1c</guid>
+      <pubDate>Wed, 30 Dec 2026 11:52:00 -0300</pubDate>
+      <author>Business Insider</author>
+      <enclosure url="https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11" alt=""&gt;&lt;/p&gt;&lt;p&gt;IQ Rover da ZenaDrone expande seu portfólio de robótica autônoma para sistemas terrestres, com desenvolvimento de próxima geração e testes de campo planejados para 2027 30, 2026 (GLOBE NEWSWIRE) -- ZenaTech, Inc. e soluções de computação quântica, anuncia que sua subsidiária ZenaDrone desenvolveu um protótipo funcional de um veículo terrestre autônomo não tripulado (UGV), chamado IQ Rover. Aplicações de suporte do Departamento de Defesa (DoD), incluindo levantamento de instalações militares, inspeções de infraestrutura e logística de rotina, juntamente com levantamento de terrenos comerciais.&lt;br&gt;“Vemos potencial para a robótica terrestre apoiar a infraestrutura de defesa e os requisitos logísticos dos EUA, ao mesmo tempo que melhora a produtividade em nossas operações comerciais de Drone como serviço.&lt;/p&gt;</description>
     </item>
     <item>
       <title>O robô humanóide NEO da 1X finalmente sai do chão de fábrica para as primeiras entregas em domicílio</title>
@@ -184,132 +255,6 @@
       <description>&lt;p&gt;&lt;img src="https://cdn.irobotnews.com/news/photo/202612/50359_106967_4919.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;O fornecimento de LiDAR 2D e 3D para robôs da SOS Lab, uma empresa de soluções de inteligência espacial baseada em LiDAR, está apresentando um rápido aumento este ano.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Tendência semanal do preço das ações da empresa de robôs (28/12 ~ 30/12)</title>
-      <link>https://www.irobotnews.com/news/articleView.html?idxno=50347</link>
-      <guid isPermaLink="false">32cf9148ef7708</guid>
-      <pubDate>Wed, 30 Dec 2026 04:33:00 -0300</pubDate>
-      <author>Robot Newspaper (Coreia)</author>
-      <enclosure url="https://cdn.irobotnews.com/news/photo/202612/50347_106973_4047.png" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.irobotnews.com/news/photo/202612/50347_106973_4047.png" alt=""&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agência Nacional de Polícia estabelece fundo de 12,5 bilhões de won para promover a indústria de segurança... Investimento em empresas de robôs, etc.</title>
-      <link>https://www.yna.co.kr/view/AKR20261230066800004</link>
-      <guid isPermaLink="false">a2def55a931043</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0300</pubDate>
-      <author>연합뉴스</author>
-      <enclosure url="https://img7.yna.co.kr/photo/yna/YH/2026/08/04/PYH2026080404510001300_P4.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://img7.yna.co.kr/photo/yna/YH/2026/08/04/PYH2026080404510001300_P4.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Seoul = Yonhap News) Repórter Ji-eun Han = A Agência Nacional de Polícia anunciou no dia 30 que formou um &amp;#x27;Fundo (Política) de Segurança Pública&amp;#x27; no valor de 12,5 bilhões de won para apoiar o crescimento de pequenas e médias empresas e empresas de risco com tecnologia de segurança de ponta. 7,5 mil milhões de KRW de investimento do sector privado foram adicionados ao investimento do governo de 5 mil milhões de KRW através do Fundo de Fundos da Conta Nacional de Segurança (Segurança). Um gestor selecionado através de recrutamento e seleção pública é responsável pela gestão. Os principais alvos de investimento são pequenas e médias empresas de risco na área de segurança com tecnologias de ponta, como inteligência artificial (IA), robôs e veículos aéreos não tripulados (drones). Pretendemos descobrir empresas com elevado potencial de crescimento, com foco em empresas participantes em projetos nacionais de investigação e desenvolvimento na área da segurança pública, empresas designadas como produtos inovadores pela Agência Nacional de Polícia, e empresas participantes na Feira Internacional da Indústria de Segurança Pública, e também investir em start-ups em fase inicial. A Agência Nacional de Polícia planeia reforçar o apoio desde o desenvolvimento tecnológico à comercialização e entrada nos mercados nacionais e estrangeiros, acrescentando financiamento político à investigação e desenvolvimento existentes, verificação no terreno e apoio ao desenvolvimento de mercado.&lt;br&gt;Estamos também a prosseguir a promulgação da “Lei de Promoção da Indústria de Segurança Pública” para promover sistematicamente a indústria de segurança pública.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Damien Robotics implanta três camadas de segurança antecipadamente para atender às necessidades de semicondutores e indústrias-chave | Economia Industrial</title>
-      <link>https://www.cna.com.tw/news/afe/202612300059.aspx</link>
-      <guid isPermaLink="false">4df47ff57bc8e3</guid>
-      <pubDate>Wed, 30 Dec 2026 00:01:00 -0300</pubDate>
-      <author>中央社 CNA</author>
-      <enclosure url="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261230/1716x900_wmkn_0_C20261230000018.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261230/1716x900_wmkn_0_C20261230000018.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Observando as necessidades de segurança da informação dos clientes para aquisição de equipamentos, Daming Robotics disse que recentemente, os clientes na área de semicondutores solicitaram a certificação de segurança da informação industrial IEC 62443, e os clientes nas principais áreas de defesa também solicitaram a certificação de gerenciamento de segurança da informação ISO 27001. Em resposta às necessidades de segurança da informação de semicondutores e indústrias-chave e aos novos regulamentos da Lei de Resiliência Cibernética (CRA) da União Europeia, a Techman Robotics destacou que estabeleceu três níveis de gerenciamento de segurança de informações corporativas, processos seguros de desenvolvimento de produtos e proteção de segurança de informações de produtos, estendendo o gerenciamento de segurança de informações para operações corporativas, pesquisa e desenvolvimento de produtos e implantação de equipamentos, e continua a melhorar mecanismos como gerenciamento de vulnerabilidades, atualizações de segurança, notificações de incidentes e diretrizes de implantação de segurança para responder aos regulamentos internacionais de segurança da informação e às necessidades dos clientes.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Robôs automatizam fabricação de calçados</title>
-      <link>https://www.assemblymag.com/articles/100693-robots-automate-footwear-manufacturing</link>
-      <guid isPermaLink="false">3a0d7c69cb5520</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:00 -0300</pubDate>
-      <author>Assembly Magazine</author>
-      <enclosure url="https://www.assemblymag.com/ext/resources/2026/12/24/asb0127desma2.jpg?height=635&amp;t=1798080632&amp;width=1200" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://www.assemblymag.com/ext/resources/2026/12/24/asb0127desma2.jpg?height=635&amp;amp;t=1798080632&amp;amp;width=1200" alt=""&gt;&lt;/p&gt;&lt;p&gt;Em parceria com a ABB Robotics, a DESMA foi uma das primeiras empresas a integrar robôs no processo de fabricação de calçados em meados da década de 1980. Em 1990, a DESMA havia implantado 70 robôs ABB em aplicações de fabricação de calçados, lidando com tarefas como rugosidade de material, distribuição de adesivos e pulverização de agentes desmoldantes. Hoje, mais de 1.700 robôs ABB estão operando nas instalações de clientes da DESMA em todo o mundo.&lt;br&gt;Ao longo dos anos, a colaboração entre a DESMA e a ABB Robotics aprofundou-se, com as duas empresas co-desenvolvendo sistemas de produção especificamente para a indústria do calçado. “Nossos robôs são agora parte integrante dos sistemas DESMA.” “A combinação do sistema DESMA e dos robôs ABB nos permite produzir calçados de segurança de alta qualidade aqui mesmo na Alemanha”, afirma Thomas Schwieder, gerente de produção da Strauss Deutschland GmbH &amp;amp; Co.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>“Os hospitais também respondem aos assistentes pessoais de IA com IA”... Robotcom lança a persona de IA ‘Didi’</title>
-      <link>https://www.donga.com/news/Economy/article/all/20261230/135290809/1</link>
-      <guid isPermaLink="false">81121550662aa6</guid>
-      <pubDate>Wed, 30 Dec 2026 02:17:00 -0300</pubDate>
-      <author>동아일보</author>
-      <enclosure url="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135290801.1.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135290801.1.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;A Robotcom, empresa especializada em inteligência artificial (IA) de voz médica, anunciou no dia 30 que lançou e comercializou o ‘DD’, uma solução que cria personas de consulta de IA com base em registros reais de chamadas de hospitais. Em linha com a tendência de assistentes pessoais de IA substituindo reservas hospitalares e consultas telefônicas, hospitais e clínicas estão respondendo a chamadas de assistentes de IA…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Universidade de Ciência e Tecnologia de Kunshan sediou a Competição Asiática de Esportes de Robôs, e a colaboração entre departamentos ganhou 7 prêmios para demonstrar capacidades operacionais reais.</title>
-      <link>https://www.cna.com.tw/postwrite/chi/454368</link>
-      <guid isPermaLink="false">7055bdc64bb405</guid>
-      <pubDate>Wed, 30 Dec 2026 03:11:00 -0300</pubDate>
-      <author>中央社 CNA</author>
-      <enclosure url="https://imgcdn.cna.com.tw/www/postwrite/2026/20261230/00454368.202612301360999006M.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://imgcdn.cna.com.tw/www/postwrite/2026/20261230/00454368.202612301360999006M.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Central News Service 20261230 14:17:02) A Universidade de Ciência e Tecnologia de Kunshan realizou a &amp;quot;38ª Competição Esportiva de Robôs Asiáticos da AERC de 2026&amp;quot; no ginásio do campus em 12 de dezembro, atraindo 344 equipes e quase 900 jogadores de toda Taipei, Central e Sul da China para competir. Foram planejadas 10 competições e pela primeira vez foram incluídas competições de drones, estendendo a competição tecnológica do solo ao ar. Os professores e alunos da Universidade de Ciência e Tecnologia de Kunshan também brilharam nesta competição. Eles formaram equipes interdepartamentais para participar dos desafios de prevenção de obstáculos controlados pelo programa do robô e dos desafios de prevenção de obstáculos controlados remotamente. Eles ganharam um total de 7 prêmios, incluindo 1 segundo lugar, 2 3º lugar e 4 trabalhos excelentes, demonstrando a profunda implementação tecnológica da escola e as capacidades de integração entre domínios.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Os robôs treinam em uma academia de 600 metros quadrados em Pádua</title>
-      <link>https://www.ilsole24ore.com/art/i-robot-si-allenano-una-palestra-600-metri-quadri-padova-AJKvx4zC</link>
-      <guid isPermaLink="false">7eaafbc9808c59</guid>
-      <pubDate>Wed, 30 Dec 2026 03:30:00 -0300</pubDate>
-      <author>Il Sole 24 ORE</author>
-      <enclosure url="https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/Robot_Human_Project_01-U25280108604jRw-1440x752@IlSole24Ore-Web.jpg?r=1170x507" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/Robot_Human_Project_01-U25280108604jRw-1440x752@IlSole24Ore-Web.jpg?r=1170x507" alt=""&gt;&lt;/p&gt;&lt;p&gt;Um centro de 600 metros quadrados dedicado ao desenvolvimento e aplicação de IA Física: ou seja, uma academia para robôs. É aqui que a Human Robotics, startup milanesa especializada no desenvolvimento de inteligência robótica operacional, iniciou o seu Ginásio de Inteligência Robótica. A estrutura, que será inaugurada oficialmente nos primeiros meses de 2027, já está operacional e acolhe diversas atividades de formação robótica.&lt;br&gt;A Human Robotics já tem duas patentes e 10 projetos em curso entre Milão e Pádua, com atividades de investigação, desenvolvimento e formação robótica que afetam vários setores: desde a segurança no local de trabalho, cuidados domiciliários e as pessoas mais vulneráveis, até à indústria e comércio retalhista em grande escala, agricultura, logística e movimentação de mercadorias.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ministério da Segurança Alimentar e Medicamentosa rejeita pedido de aprovação do robô cirúrgico da ReevesMed… Plano de comercialização interrompido</title>
-      <link>https://biz.chosun.com/science-chosun/bio/2026/12/30/COQE4SCLZJHWPCGWDW6LI37IX4/</link>
-      <guid isPermaLink="false">0b28331fd13ba5</guid>
-      <pubDate>Wed, 30 Dec 2026 03:58:00 -0300</pubDate>
-      <author>Chosunbiz</author>
-      <enclosure url="https://biz.chosun.com/resizer/v2/VWNS6C2X5RGVJBRVS75JBSX5OA.png?auth=150d1a1bd60e3e8f7aae363bdbbdba138172f16838fd8413f4f2c6628f7f7600&amp;width=1200&amp;height=630&amp;smart=true" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://biz.chosun.com/resizer/v2/VWNS6C2X5RGVJBRVS75JBSX5OA.png?auth=150d1a1bd60e3e8f7aae363bdbbdba138172f16838fd8413f4f2c6628f7f7600&amp;amp;width=1200&amp;amp;height=630&amp;amp;smart=true" alt=""&gt;&lt;/p&gt;&lt;p&gt;LivesMed (491000), uma empresa de desenvolvimento de robôs cirúrgicos, rejeitou seu pedido de aprovação de produto nacional para o robô cirúrgico &amp;#x27;STARK&amp;#x27;, que vem desenvolvendo como um motor de crescimento de próxima geração. Como a aprovação foi cancelada durante o ano, aumentou a incerteza no cronograma de comercialização e no desempenho futuro do robô cirúrgico. A LivesMed anunciou no dia 30 que havia recebido um aviso de rejeição do Ministério de Segurança Alimentar e Medicamentos no dia anterior em relação ao pedido de Stark para aprovação do produto devido à não apresentação de dados de ensaios clínicos. A empresa solicitou a aprovação do plano de ensaios clínicos da Stark em dezembro do ano passado. No entanto, o Ministério da Segurança Alimentar e Medicamentosa solicitou dados de ensaios clínicos para provar a segurança e eficácia durante o processo de revisão de aprovação do produto Stark. Anteriormente, a LivesMed anunciou no dia 23 que era difícil enviar os dados dos ensaios clínicos solicitados pelo Ministério da Segurança Alimentar e Medicamentária até o prazo de suplementação do dia 24, tornando praticamente difícil a obtenção da aprovação dentro de um ano.&lt;br&gt;A empresa disse: “Planejamos encurtar o período geral de aprovação reutilizando os dados revisados ​​na revisão de aprovação do produto existente e discutindo com o Ministério da Segurança Alimentar e Medicamentos um plano para realizar alguns procedimentos de revisão em paralelo”.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coreia rejeita aprovação do robô cirúrgico Livsmed, atrasando comercialização</title>
-      <link>https://biz.chosun.com/en/en-science/2026/12/30/TCTGPNLDNBFDDH2G24ABXSESGI/</link>
-      <guid isPermaLink="false">e8873993298dd4</guid>
-      <pubDate>Wed, 30 Dec 2026 03:58:00 -0300</pubDate>
-      <author>Chosunbiz</author>
-      <enclosure url="https://biz.chosun.com/resizer/v2/VWNS6C2X5RGVJBRVS75JBSX5OA.png?auth=150d1a1bd60e3e8f7aae363bdbbdba138172f16838fd8413f4f2c6628f7f7600&amp;width=1200&amp;height=630&amp;smart=true" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://biz.chosun.com/resizer/v2/VWNS6C2X5RGVJBRVS75JBSX5OA.png?auth=150d1a1bd60e3e8f7aae363bdbbdba138172f16838fd8413f4f2c6628f7f7600&amp;amp;width=1200&amp;amp;height=630&amp;amp;smart=true" alt=""&gt;&lt;/p&gt;&lt;p&gt;O pedido do desenvolvedor de robôs cirúrgicos Livsmed (491000) para aprovação doméstica do Stark, um robô cirúrgico que desenvolveu como um impulsionador de crescimento da próxima geração, foi rejeitado. A Livsmed disse no dia 30 que o Ministério da Segurança Alimentar e Medicamentos a tinha notificado no dia anterior de que o seu pedido de aprovação do Stark tinha sido rejeitado, citando razões que incluíam a não apresentação de dados de ensaios clínicos.&lt;br&gt;A empresa solicitou a aprovação de um plano de ensaio clínico para Stark em dezembro do ano passado. Livsmed disse anteriormente, no dia 23, que a aprovação dentro de um ano era efectivamente improvável porque seria difícil submeter os dados dos ensaios clínicos solicitados pelo Ministério da Segurança Alimentar e Medicamentos até ao dia 24, prazo para fornecimento de dados suplementares.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Saindo da sala de aula e entrando no cenário tecnológico, o Departamento de Robótica da Universidade de Queensland observa uma corrida entre países no mundo real para explorar a tecnologia de IA incorporada</title>
-      <link>https://www.cna.com.tw/postwrite/chi/454373</link>
-      <guid isPermaLink="false">6d341fe1fc36e7</guid>
-      <pubDate>Wed, 30 Dec 2026 04:01:00 -0300</pubDate>
-      <author>中央社 CNA</author>
-      <enclosure url="https://imgcdn.cna.com.tw/www/postwrite/2026/20261230/00454373.202612301394186910M.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://imgcdn.cna.com.tw/www/postwrite/2026/20261230/00454373.202612301394186910M.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Serviço de Informações da Agência Central de Notícias 20261230 15:02:36) A fim de permitir que os alunos tenham uma compreensão mais profunda das capacidades de movimento dos robôs, adaptabilidade ambiental e tecnologia de tomada de decisão autônoma, o Departamento de Engenharia de Robôs Inteligentes da Universidade de Ciência e Tecnologia de Kunshan conduziu 44 professores e alunos ao &amp;quot;Centro Nacional de Pesquisa de Robôs&amp;quot; em Sharon em 19 de dezembro para observar o experimento nacional. A &amp;quot;Competição por convite de realidade cross-country de robôs 2026&amp;quot; organizada pelo instituto oferece uma visão detalhada de como as equipes participantes usam o design de mecanismos de robôs, tecnologia de detecção e controle de movimento para superar terrenos complexos, como poças de lama, escadas e encostas de cascalho, e compreender melhor o potencial de desenvolvimento e os desafios técnicos dos robôs de IA incorporados.&lt;br&gt;A competição está dividida em “grupo autônomo” e “grupo de controle remoto”. Os dois grupos devem desafiar juntos o mesmo caminho difícil.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apesar do declínio do KOSPI este mês... ETFs espaciais, renováveis ​​e robóticos estão no ‘Santa Rally’ (abrangente)</title>
-      <link>https://www.yna.co.kr/view/AKR20261230072351008</link>
-      <guid isPermaLink="false">e3939ac119b0e7</guid>
-      <pubDate>Wed, 30 Dec 2026 04:07:00 -0300</pubDate>
-      <author>연합뉴스</author>
-      <enclosure url="https://img8.yna.co.kr/photo/cms/2025/06/05/61/PCM20250605000061990_P4.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://img8.yna.co.kr/photo/cms/2025/06/05/61/PCM20250605000061990_P4.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Seul = Yonhap News) Repórter Go Eun-ji = Embora o mercado de ações doméstico tenha caído ligeiramente em dezembro, o último mês deste ano, os fundos negociados em bolsa (ETFs) que investem intensamente em algumas indústrias, como espaço, energia renovável e robótica, tiveram um &amp;#x27;rally do Papai Noel&amp;#x27;. De acordo com a Bolsa da Coreia no dia 30, o produto que mais subiu entre os ETFs nacionais listados do dia 1º até hoje foi a &amp;#x27;Cadeia de Valor Aeroespacial SOL&amp;#x27;, com 33,31%. A razão pela qual os ETFs que investem em empresas aeroespaciais nacionais obtiveram retornos elevados foi porque as expectativas de que as empresas de materiais e peças espaciais se beneficiassem aumentaram à medida que o governo dos EUA aprovou a implantação de satélites para centros de dados espaciais de inteligência artificial (IA) de empresas espaciais globais, como a SpaceX. Assim, &amp;#x27;PLUS K Defense Industry Leverage&amp;#x27; (25,06%) e &amp;#x27;KODEX Defense Industry TOP 10 Leverage&amp;#x27; (23,50%) ficaram em 4º e 7º lugar na taxa de aumento neste mês, respectivamente.&lt;br&gt;Os ETFs relacionados com o Hyundai Motor Group também alcançaram resultados notáveis ​​antes da CES, a maior exposição mundial de eletrodomésticos e tecnologias de informação (TI), que se realizará em Las Vegas, EUA, em janeiro do próximo ano. Além disso, produtos relacionados à inteligência artificial (IA), como &amp;#x27;RISE AI Platform&amp;#x27; (31,23%), &amp;#x27;KODEX US AI Agent Active&amp;#x27; (24,04%) e &amp;#x27;ACE US AI TOP6 PLUS&amp;#x27; (21,58%) registraram um aumento de mais de 20%, e à medida que as preocupações com a estabilidade aumentavam, &amp;#x27;TIGER Global AI Cybersecurity&amp;#x27;, o único ETF temático de segurança cibernética da Coreia, também subiu 27,43%. Eu corri. (Seul = Yonhap News) Repórter Myung-gon Seo = O preço de fechamento do KOSPI é exibido no display eletrônico da sala de negociação da agência principal do Hana Bank em Jung-gu, Seul, no dia 30, último dia de negociação deste ano.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A cidade de Suncheon e a Câmara Municipal de Suncheon expandem a cooperação com empresas chinesas de IA e robôs</title>
-      <link>https://www.yna.co.kr/view/AKR20261230146600054</link>
-      <guid isPermaLink="false">d42d59e866a594</guid>
-      <pubDate>Wed, 30 Dec 2026 04:36:00 -0300</pubDate>
-      <author>연합뉴스</author>
-      <enclosure url="https://img2.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230146600054_01_i_P4.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://img2.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230146600054_01_i_P4.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Suncheon = Yonhap News) Repórter Jang Ah-reum = Funcionários da cidade de Suncheon e da Câmara Municipal de Suncheon visitaram locais da indústria de alta tecnologia em Ningbo e Xangai, na China, e discutiram maneiras de expandir a cooperação econômica e industrial. De acordo com Suncheon City, no dia 30, uma delegação visitante, incluindo o prefeito Son Hoon-mo e o presidente do conselho municipal, Yoo Young-cheol, visitou a DeepBlue Technology em Xangai, China, no dia anterior, e assinou um acordo comercial para intercâmbio de tecnologia de ponta e desenvolvimento de cidades inteligentes. A Deep Blue Technology é uma empresa que desenvolve veículos autônomos e robôs inteligentes baseados em inteligência artificial (IA) e os aplica em instalações industriais. A cidade de Suncheon explorou a melhoria dos serviços públicos utilizando IA e tecnologia robótica e a transformação da produção local em inteligência artificial (AX), e também discutiu a possibilidade de ligar a tecnologia de IA à indústria de conteúdos culturais que está a promover.&lt;br&gt;Estas organizações decidiram trocar informações tecnológicas de ponta e tendências tecnológicas, fornecer aconselhamento mútuo para descobrir modelos de aplicação de tecnologia de ponta nos setores público e industrial e construir redes humanas e acadêmicas. No dia 28, Suncheon City visitou Supp Intelligent Technology Co., Ltd., Yager 5G Smart Factory, Fortire e Geely Automobile Factory em Ningbo, China, sua cidade irmã, para observar casos de inovação em equipamentos de automação de fabricação de roupas, eletrodomésticos inteligentes para cozinha e tecnologia de direção autônoma, e buscar maneiras de aplicá-los na transformação de fábricas inteligentes locais. O prefeito de Suncheon, Son Hoon-mo, disse: “Continuaremos a buscar maneiras de cooperar para melhorar os serviços públicos que os cidadãos possam experimentar, fortalecer a competitividade das empresas locais e promover indústrias futuras”.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tragédia em Maniva, Nicholas Fada, de 25 anos, encontrado morto em uma ravina: queria tirar fotos e vídeos em grandes altitudes com um drone, era árbitro e oficial de quadra de basquete</title>
-      <link>https://brescia.corriere.it/notizie/cronaca/26_dicembre_29/tragedia-sul-maniva-giovane-escursionista-disperso-trovato-morto-2e6dc1ce-b63a-4b86-b9c5-e530f5c33xlk.shtml</link>
-      <guid isPermaLink="false">df397b57c21f09</guid>
-      <pubDate>Wed, 30 Dec 2026 04:37:00 -0300</pubDate>
-      <author>Corriere Brescia</author>
-      <enclosure url="https://dimages2.corriereobjects.it/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33fcef3e42d.r_d.217-388-0.jpeg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://dimages2.corriereobjects.it/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33fcef3e42d.r_d.217-388-0.jpeg" alt=""&gt;&lt;/p&gt;&lt;p&gt;O corpo de Nicholas Fada, engenheiro de 25 anos de Sarezzo, identificado e recuperado graças à intervenção dos bombeiros e da tecnologia IMSI Catcher. Ele tinha apenas 25 anos, Nicholas Fada. Do sobrevoo, o jovem de 25 anos foi avistado no fundo de uma encosta. Graças à tecnologia disponibilizada, foi possível determinar a posição do smartphone do jovem de 25 anos no céu e direcionar os socorristas para o ponto exato de recuperação.&lt;br&gt;Também trabalham para o Corpo de Bombeiros as equipes especializadas em neve e a unidade de Sistemas de Aeronaves Remotamente Pilotadas. Isto foi localizado graças à tecnologia IMSI Catcher. Porque você ou outra pessoa está lendo o Corriere.it com esta conta em mais de dois dispositivos/logins.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Com um drone eles tentam entregar drogas e celulares aos presos capturados</title>
-      <link>https://www.ansa.it/campania/notizie/2026/12/30/con-un-drone-tentano-di-consegnare-droga-e-cellulari-ai-detenuti-presi_af6fe54e-a5b3-4427-97ec-e78b04c8ce16.html</link>
-      <guid isPermaLink="false">5c1d753b6752b5</guid>
-      <pubDate>Wed, 30 Dec 2026 05:10:00 -0300</pubDate>
-      <author>ANSA</author>
-      <enclosure url="https://www.ansa.it/webimages/img_1280x720/2026/5/9/ca0166f58d0643bfbd87e49d905ec73d.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://www.ansa.it/webimages/img_1280x720/2026/5/9/ca0166f58d0643bfbd87e49d905ec73d.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Usando um drone tentavam entregar drogas e dois celulares de última geração aos internos de Poggioreale: os dois pilotos da aeronave detida pela Polícia de Penit acabaram na mesma prisão onde pretendiam depositar sua carga... (ANSA)&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>[Vídeo] Robô ‘foge’ enquanto faz trabalhos domésticos… Chutando a parede, chutando o cliente</title>
       <link>https://www.yna.co.kr/view/AKR20261230157200704</link>
       <guid isPermaLink="false">df3f4376c8bde5</guid>
@@ -319,46 +264,103 @@
       <description>&lt;p&gt;&lt;img src="https://img8.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230157200704_01_i_P4.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Seul = Yonhap News) É chocante que um robô humanóide que estava ajudando nas tarefas domésticas na Noruega de repente perdeu o controle e ficou furioso. Segundo a Reuters no dia 29 (hora local), este robô é o ‘Prophy’, um robô humanóide doméstico desenvolvido por uma startup sediada na Noruega. A situação inesperada ocorreu recentemente quando o co-desenvolvedor da startup trouxe o Profi para sua casa e estava demonstrando as funções do robô. Profi, que estava servindo os convidados, de repente perdeu o controle e avançou contra as pessoas, chutando-as violentamente. Além disso, enquanto exibia movimentos de caratê, ele chutou a parede e objetos caíram, deixando a casa uma bagunça. Vídeo: Reuters, Site Proptonomy, Daily Mail, YouTube Proptonomy&lt;/p&gt;</description>
     </item>
     <item>
-      <title>O que vem a seguir para a tecnologia em 2027?</title>
-      <link>https://www.ft.com/content/cd318e85-7b73-43de-a0fa-a0ad6d8903f4?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">1c693f7bfdbe7b</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:00 -0300</pubDate>
-      <author>Financial Times</author>
-      <description>&lt;p&gt;Perder o controle da IA, dos robôs humanóides e dos data centers no espaço&lt;/p&gt;</description>
+      <title>[Vídeo] Robô ‘foge’ enquanto faz trabalhos domésticos… Chutando a parede, chutando o cliente</title>
+      <link>https://www.yna.co.kr/amp/view/MYH20261230015100704</link>
+      <guid isPermaLink="false">88bd94153ddfe3</guid>
+      <pubDate>Wed, 30 Dec 2026 05:26:00 -0300</pubDate>
+      <author>연합뉴스</author>
+      <enclosure url="https://img7.yna.co.kr/mpic/YH/2026/12/30/MYH20261230015100704_P1.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://img7.yna.co.kr/mpic/YH/2026/12/30/MYH20261230015100704_P1.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;(Seul = Yonhap News) É chocante que um robô humanóide que estava ajudando nas tarefas domésticas na Noruega de repente perdeu o controle e ficou furioso. Segundo a Reuters no dia 29 (hora local), este robô é o ‘Prophy’, um robô humanóide doméstico desenvolvido por uma startup sediada na Noruega. A situação inesperada ocorreu recentemente quando o co-desenvolvedor da startup trouxe o Profi para sua casa e estava demonstrando as funções do robô. Profi, que estava servindo os convidados, de repente perdeu o controle e avançou contra as pessoas, chutando-as violentamente. Além disso, enquanto exibia movimentos de caratê, ele chutou a parede e objetos caíram, deixando a casa uma bagunça. Vídeo: Reuters, Site Proptonomy, Daily Mail, YouTube Proptonomy&lt;/p&gt;</description>
     </item>
     <item>
-      <title>1X começou a enviar seu robô humanóide de US$ 20.000, mas há um problema</title>
-      <link>https://www.digitaltrends.com/cool-tech/1x-has-started-shipping-its-20000-humanoid-robot-but-theres-a-catch/</link>
-      <guid isPermaLink="false">1dc462498e13b9</guid>
-      <pubDate>Wed, 30 Dec 2026 02:39:00 -0300</pubDate>
-      <author>Digital Trends</author>
-      <enclosure url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/1X-Neo-robot.jpg?resize=1200%2C630&amp;ssl=1" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/1X-Neo-robot.jpg?resize=1200%2C630&amp;amp;ssl=1" alt=""&gt;&lt;/p&gt;&lt;p&gt;1X nos prometeu um robô humanóide que poderia fazer nossas tarefas domésticas, mas eu estava cético. A demonstração inicial do robô autônomo não foi muito impressionante e contou com um operador humano especializado para lidar com tarefas complexas, o que levantou grandes preocupações com a privacidade. Eu nem tinha certeza se eles enviariam o produto no prazo, mas 1X provou que estávamos errados. Pouco antes do final de 2026, a 1X despachou as primeiras unidades do NEO, seu robô humanóide de US$ 20.000, para pessoas que o encomendaram.&lt;br&gt;Mas antes de correr para a porta da frente, saiba que os primeiros robôs foram enviados para amigos e familiares da 1X, já que a empresa está começando pequena. É um robô humanóide que visa realizar as tarefas domésticas para você. A 1X agora retirou-o da experiência NEO padrão para se concentrar em tornar o NEO totalmente autônomo.&lt;/p&gt;</description>
+      <title>Insta360 Toast dá às suas fotos favoritas um pequeno novo lar</title>
+      <link>https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/</link>
+      <guid isPermaLink="false">644b516b7448e4</guid>
+      <pubDate>Wed, 30 Dec 2026 07:57:00 -0300</pubDate>
+      <author>DroneDJ</author>
+      <enclosure url="https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&amp;strip=all&amp;w=1200" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&amp;amp;strip=all&amp;amp;w=1200" alt=""&gt;&lt;/p&gt;&lt;p&gt;Insta360 Toast é um novo display fotográfico E-Ink portátil projetado para trazer suas fotos favoritas para a vida cotidiana.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Os humanóides feitos pelo Vietnã são assim... Mesmo que eu caia, eu ‘pulo’ sozinho.</title>
-      <link>https://www.etnews.com/20261229000465</link>
-      <guid isPermaLink="false">f3dbbed8ce8168</guid>
-      <pubDate>Wed, 30 Dec 2026 04:50:00 -0300</pubDate>
-      <author>전자신문</author>
-      <enclosure url="https://img.etnews.com/news/article/2026/12/29/news-p.v1.20261229.ab57ef4bcd7546e2b4415edde656a3a4_P1.jpg" type="image/jpeg" />
-      <description>&lt;p&gt;&lt;img src="https://img.etnews.com/news/article/2026/12/29/news-p.v1.20261229.ab57ef4bcd7546e2b4415edde656a3a4_P1.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Um pequeno robô humanóide que se levanta sozinho mesmo quando cai foi revelado no Vietnã. O ‘Mini Motion’, desenvolvido pela empresa de robôs vietnamita Vinmotion, pode correr em superfícies irregulares e levantar-se sozinho mesmo que caia devido a um impacto externo. Os pesquisadores usaram o mini-movimento para reduzir o impacto das quedas e estudaram técnicas para se levantar novamente. Inspirados na técnica de queda das artes marciais, aprendemos os movimentos de rolar o corpo e recuperar a postura em um ambiente virtual e depois aplicamos em um robô real e testamos. Minimovimentos também podem ser realizados subindo em uma plataforma alta ou virando o corpo para trás. A Vinmotion está desenvolvendo este robô para que possa ser utilizado em diversas áreas, como educação, pesquisa e entretenimento. Repórter Lee Chang-min re34521@etnews.com&lt;/p&gt;</description>
+      <title>Robô humanóide vence moradores de Barcelona</title>
+      <link>https://www.nbcnews.com/video/shorts/humanoid-robot-wins-over-residents-in-barcelona-276075077693</link>
+      <guid isPermaLink="false">5ace5db1e9134e</guid>
+      <pubDate>Wed, 30 Dec 2026 07:58:00 -0300</pubDate>
+      <author>NBC News</author>
+      <enclosure url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/thumb-zxpjaa.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/thumb-zxpjaa.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Robô humanóide vence moradores de Barcelona&lt;/p&gt;</description>
     </item>
     <item>
-      <title>revisa a previsão de dividendos de final de ano para o ano fiscal de 2026 de ¥ 4 para ¥ 1</title>
-      <link>https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9473405/robot-home-inc-revises-fy2026-year-end-dividend-forecast-to-yen4-from-yen1/</link>
-      <guid isPermaLink="false">66b88f67f4cbe1</guid>
-      <pubDate>Wed, 30 Dec 2026 00:57:00 -0300</pubDate>
-      <author>The Globe and Mail</author>
-      <description>&lt;p&gt;anunciou em 18 de dezembro de 2026 que seu Conselho de Administração revisou a previsão de dividendos de final de ano para o ano fiscal encerrado em 31 de dezembro de 2026, para ¥ 4 por ação, em relação ao ¥ 1 anunciado anteriormente. A previsão revisada define o dividendo anual total em ¥ 5 por ação, incluindo o dividendo de ¥ 1 do segundo trimestre, em comparação com a previsão anterior de ¥ 2; a empresa disse que o aumento foi decidido após considerar o desempenho dos negócios e a posição financeira do ano em curso para aumentar o retorno aos acionistas.&lt;br&gt;Recurso TipRanks: Procurando as melhores ações para comprar? Dados de mercado (serão abertos em uma nova aba) fornecidos pela Barchart. As informações podem ser atrasadas, são fornecidas “tal como estão” e servem apenas para fins informativos e não para negociação, investimento ou aconselhamento.&lt;/p&gt;</description>
+      <title>Proprietários de DJI Mini 5 Pro, é hora de uma verificação de software</title>
+      <link>https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/</link>
+      <guid isPermaLink="false">812374ed2b7291</guid>
+      <pubDate>Wed, 30 Dec 2026 08:16:00 -0300</pubDate>
+      <author>DroneDJ</author>
+      <enclosure url="https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&amp;strip=all&amp;w=1200" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&amp;amp;strip=all&amp;amp;w=1200" alt=""&gt;&lt;/p&gt;&lt;p&gt;Se o DJI Mini 5 Pro for sua câmera aérea preferida, reserve um momento para verificar o firmware mais recente antes de sua próxima sessão de vôo.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>robot home estabelece programa de benefícios aos acionistas, oferecendo descontos de 1% em apartamentos e 10% de descontos em taxas de corretagem de abril de 2027 a março de 2028</title>
-      <link>https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9473403/robot-home-establishes-shareholder-benefit-program-offering-1-apartment-discounts-and-10-brokerage-fee-discounts-for-april-2027-march-2028/</link>
-      <guid isPermaLink="false">b2b874edc40a2f</guid>
-      <pubDate>Wed, 30 Dec 2026 00:58:00 -0300</pubDate>
-      <author>The Globe and Mail</author>
-      <description>&lt;p&gt;O Grupo Robot Home Inc. desenvolve e vende novos prédios de apartamentos e intermedia transações imobiliárias; o benefício de corretagem se aplica a propriedades elegíveis no Japão. A empresa disse que o seu novo programa de acionistas tem como objetivo agradecer aos acionistas, aprofundar a compreensão das suas ofertas de apartamentos e expandir a sua base de acionistas a médio e longo prazo. 18 de dezembro de 2026, para conceder cupons aos acionistas registrados no final de dezembro de 2026 detentores de pelo menos 10.000 ações, com um a cinco cupons com base nas participações. De 1º de abril de 2027 a 31 de março de 2028, cada cupom pode oferecer um desconto de 1% na compra qualificada de novos apartamentos ou um desconto de 10% nas taxas de corretagem imobiliária intermediadas pelo Grupo, sujeito às condições do programa.&lt;/p&gt;</description>
+      <title>A FCC acaba de fechar outra porta para drones vinculados à DJI nos EUA</title>
+      <link>https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2/</link>
+      <guid isPermaLink="false">0b8d466a9a7711</guid>
+      <pubDate>Wed, 30 Dec 2026 08:42:00 -0300</pubDate>
+      <author>DroneDJ</author>
+      <enclosure url="https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&amp;strip=all&amp;w=1200" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&amp;amp;strip=all&amp;amp;w=1200" alt=""&gt;&lt;/p&gt;&lt;p&gt;Esta última ação baseia-se na decisão da FCC de dezembro de 2025 sobre drones e componentes críticos produzidos no exterior.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Em 2027 chega Nora, o robô humanóide projetado para o mundo do entretenimento</title>
+      <link>https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html</link>
+      <guid isPermaLink="false">77c9db749494ca</guid>
+      <pubDate>Wed, 30 Dec 2026 08:50:00 -0300</pubDate>
+      <author>ANSA</author>
+      <enclosure url="https://www.ansa.it/webimages/img_1280x720/2026/12/30/5c7ed23e81d33dd1cf7811987e3cb6ea.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://www.ansa.it/webimages/img_1280x720/2026/12/30/5c7ed23e81d33dd1cf7811987e3cb6ea.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;A empresa chinesa de robótica AgiBot revelou Nora, um robô que o fabricante chama de seu primeiro “hiper-humanóide” baseado em IA e o primeiro “ídolo encarnado” do mundo. O modelo é um conceito destinado principalmente ao entretenimento ao vivo, parques temáticos e varejo, onde poderá atuar como animador, guia ou embaixador da marca. “Na fábrica”, explica um comunicado da empresa, “o valor de um robô é medido pela eficiência com que ele completa uma tarefa. Os atuadores lineares MyoDrive desenvolvem um impulso máximo de até 8.000 newtons, enquanto o movimento de todo o corpo é coordenado em tempo real pelo modelo Agile. O robô suporta mais de 40 gestos, incluindo apertar a mão de visitantes e tocar piano.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>O que uma plataforma de robô móvel precisa sobreviver antes de chegar ao local de inspeção</title>
+      <link>https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/</link>
+      <guid isPermaLink="false">eab10a3ec04ae8</guid>
+      <pubDate>Wed, 30 Dec 2026 11:18:00 -0300</pubDate>
+      <author>Robotics &amp; Automation News</author>
+      <enclosure url="https://roboticsandautomationnews.com/wp-content/uploads/2026/12/mobile-inspection-robot-1.png" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://roboticsandautomationnews.com/wp-content/uploads/2026/12/mobile-inspection-robot-1.png" alt=""&gt;&lt;/p&gt;&lt;p&gt;Em 2024, um robô de inspeção começou a trabalhar em uma plataforma Shell normalmente não tripulada, a 175 km da costa. Ao longo de seis meses registrou 1.997 pontos de inspeção, percorreu 9,33 km e não precisou de manutenção física no local, segundo estudo de caso publicado pela revista Offshore. Robot selection often begins with a datasheet. A robot that cannot cross a 6 cm threshold on the only route to the pump room is out, however good its software is.&lt;br&gt;The robot does not tip over. A ready mobile robot platform shortens that path. An inspection robot becomes site equipment, and site equipment needs an owner.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amazon patenteia sistema de failover de drone de entrega enquanto rivais já voam em configurações CubePilot de nove núcleos</title>
+      <link>https://www.suasnews.com/2026/12/amazon-patents-delivery-drone-failover-system-while-rivals-already-fly-nine-core-cubepilot-setups/</link>
+      <guid isPermaLink="false">bb1a89534ef82c</guid>
+      <pubDate>Wed, 30 Dec 2026 11:19:00 -0300</pubDate>
+      <author>sUAS News</author>
+      <enclosure url="https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/10/Amazon-Mk30-delivery-drone.jpg?fit=1200%2C669&amp;ssl=1" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/10/Amazon-Mk30-delivery-drone.jpg?fit=1200%2C669&amp;amp;ssl=1" alt=""&gt;&lt;/p&gt;&lt;p&gt;A Amazon acaba de receber uma patente novíssima nos EUA, US 12.844.308 B1 para ser exato, cobrindo uma arquitetura de computador de voo de backup projetada para pousar com segurança um drone de entrega se seu cérebro primário travar no ar. A pista principal atua como um computador de voo completo, lidando com tarefas normais do perfil da missão, incluindo decolagem, rota, prevenção de obstáculos, entrega de pacotes e pouso.&lt;br&gt;Quando o software do monitor detecta comandos de motor incorretos ou ausentes no computador principal, portas lógicas de hardware dedicadas assumem a transição real. Enquanto os departamentos jurídicos da Big Tech passam anos elaborando 20 reivindicações de patentes em torno da lógica básica de failover, as operadoras que se apoiam no ecossistema CubePilot e ArduPilot testado em batalha têm registrado silenciosamente horas de voo comercial com pilotos automáticos multi-core, triplos redundantes e dispositivos de segurança contra falhas de hardware prontos para uso.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Devo comprar um robô Porter para meu escritório?</title>
+      <link>https://www.chosun.com/english/opinion-en/2026/12/30/MXJ63ZMBCNHCXPKK6RHVBR7WIE/</link>
+      <guid isPermaLink="false">01922ceaa06f39</guid>
+      <pubDate>Wed, 30 Dec 2026 11:43:00 -0300</pubDate>
+      <author>조선일보</author>
+      <enclosure url="https://www.chosun.com/resizer/v2/ZBZ7U36GGJC5FKM3YW773MD2IY.png?auth=1039361d6154f2f0da91aae517eda60f56354f8eb470dabdcc704e7b90eb6d22&amp;width=800&amp;height=420&amp;focal=407,266" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://www.chosun.com/resizer/v2/ZBZ7U36GGJC5FKM3YW773MD2IY.png?auth=1039361d6154f2f0da91aae517eda60f56354f8eb470dabdcc704e7b90eb6d22&amp;amp;width=800&amp;amp;height=420&amp;amp;focal=407,266" alt=""&gt;&lt;/p&gt;&lt;p&gt;Devo comprar um robô Porter para meu escritório Histórias de objetos Por Park Chan-Yong Robôs vestíveis com assistência para caminhar e robôs quadrúpedes acessíveis da China estão tornando a adoção de robôs pessoais cada vez mais viável para tarefas diárias.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Previsões da indústria de drones para 2027: o que os líderes da indústria estão observando</title>
+      <link>https://dronelife.com/2026/12/30/drone-industry-predictions-2027/</link>
+      <guid isPermaLink="false">944505231f7ff5</guid>
+      <pubDate>Wed, 30 Dec 2026 12:02:00 -0300</pubDate>
+      <author>DroneLife</author>
+      <enclosure url="https://dronelife.com/wp-content/uploads/2026/12/Cinematic-Drone-Over-a-Golden-Valley.png" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://dronelife.com/wp-content/uploads/2026/12/Cinematic-Drone-Over-a-Golden-Valley.png" alt=""&gt;&lt;/p&gt;&lt;p&gt;Olhando para 2027, pedimos aos especialistas do setor que identificassem a tendência mais importante que estão observando. No entanto, o seu maior valor comercial pode vir da resolução de problemas específicos da indústria, em vez de adicionar capacidades a aeronaves de uso geral. &amp;quot;A IA é a maior mudança tecnológica na indústria de drones. Para 2027, a Skyfish está observando uma mudança em direção a drones inteligentes, de longo alcance e específicos para aplicações.&amp;quot;&lt;br&gt;A indústria de drones entra em 2027 com oportunidades significativas. Miriam escreveu mais de 3.000 artigos focados no espaço comercial de drones e é palestrante internacional e figura reconhecida no setor. Para consultoria ou redação da indústria de drones, envie um e-mail para Miriam.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Laboratório robótico configura e executa experimentos ópticos sob demanda</title>
+      <link>https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/</link>
+      <guid isPermaLink="false">a10b9d46b50269</guid>
+      <pubDate>Wed, 30 Dec 2026 13:59:00 -0300</pubDate>
+      <author>Robohub</author>
+      <enclosure url="https://robohub.org/wp-content/uploads/2026/09/MIT-Robot-Labs-01-press_0.jpg" type="image/jpeg" />
+      <description>&lt;p&gt;&lt;img src="https://robohub.org/wp-content/uploads/2026/09/MIT-Robot-Labs-01-press_0.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Dando um passo em direção a um futuro laboratório totalmente automatizado, os cientistas do MIT desenvolveram um laser robótico reconfigurável. Cada nova geração de telas de telefones, telas de televisão e painéis solares é resultado de experimentos ópticos de precisão, que usam lasers e outras fontes de luz para medir as propriedades ópticas de materiais candidatos. O novo laboratório robótico monta autonomamente componentes ópticos padrão nas configurações desejadas.&lt;br&gt;A equipe mostrou que o sistema robótico poderia construir e ajustar de forma autônoma uma cavidade de laser de mesa – um elemento-chave da maioria dos experimentos ópticos. Os engenheiros do MIT construíram um laboratório de óptica robótica que constrói, executa e desmonta um experimento óptico, sob demanda. A configuração gira em torno de um braço robótico que organiza fisicamente espelhos, lentes e outros componentes ópticos, cada um colocado em caixas personalizadas com codificação QR.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
